@@ -17,6 +17,7 @@ ollama run qwen3:8b
 
 Downloads the model the first time (5.2 GB), then opens a chat. Exit with `/bye` or **Ctrl+D**.
 Little memory? Try `llama3.2:3b` (2 GB) or `gemma3:1b` (0.8 GB).
+Step by step: [Install Qwen3 8B](https://github.com/zimindev/gde-ollama#-install-qwen3-8b).
 
 A model name is `name:tag`, where the tag is usually the size. Without a tag you get `latest`.
 
